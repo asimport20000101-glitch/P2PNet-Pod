@@ -1,0 +1,36 @@
+P2PNet-Pod Multi-Component Licensing Summary
+============================================
+
+This repository contains three distinct components governed by separate
+licenses. By using, copying, modifying, or redistributing any part of this
+repository, you agree to comply with the license terms applicable to that
+component.
+
+1. Multi-View UAV Oblique Plot Cropping Pipeline (`Crops/`)
+   - Copyright (c) 2026 P2PNet-Pod Authors
+   - License: MIT License
+   - Full text: `Crops/LICENSE`
+
+2. Field Soybean Visible Pod Point Dataset (`datasets/`)
+   - Copyright (c) 2026 P2PNet-Pod Authors
+   - License: Creative Commons Attribution-NonCommercial 4.0 International
+     (CC BY-NC 4.0)
+   - Full text / notice: `datasets/LICENSE`
+
+3. P2PNet-Pod Point-Based Counting Model (`Model/`)
+   - Derived from P2PNet (Copyright (C) 2021 THL A29 Limited, a Tencent
+     company) and includes components derived from DETR (Copyright Facebook,
+     Inc. and its affiliates, Apache License 2.0).
+   - Modifications and newly added modules (e.g., `models/fpn.py`,
+     `models/region_scaling.py`, `eval_batch.py`, `run_test.py`, and
+     enhancements to `models/matcher.py`, `models/p2pnet.py`, `engine.py`,
+     `train.py`, and `crowd_datasets/`) are Copyright (c) 2026 P2PNet-Pod
+     Authors.
+   - License: Governed by the upstream P2PNet License (`Model/LICENSE`), which
+     restricts use in source and binary forms strictly to **academic research
+     purposes only**.
+   - Full text and third-party notices: `Model/LICENSE`
+
+4. Root Documentation and Showcase Assets (`README*.md`, `Crops/vis/`, `Model/vis/`)
+   - Documentation files and pre-computed visual/numerical showcases are
+     provided for academic reference under CC BY-NC 4.0 unless otherwise noted.

@@ -1,0 +1,8 @@
+# Normalize text files to LF across platforms
+* text=auto eol=lf
+
+# Explicitly mark binary assets
+*.jpg binary
+*.jpeg binary
+*.png binary
+*.bmp binary

@@ -1,0 +1,25 @@
+# Python caches
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Training logs, outputs & model checkpoints
+*.pth
+*.pt
+*.ckpt
+log/
+ckpt/
+runs/
+eval_out/
+infer_out/
+outputs/
+
+# OS & editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+.env
