@@ -3,10 +3,9 @@ Creative Commons Attribution-NonCommercial 4.0 International (CC BY-NC 4.0)
 
 Copyright (c) 2026 P2PNet-Pod Authors
 
-This dataset (`datasets/`, including all field soybean images `Img*.jpg`,
-point annotation files `Img*.txt`, and dataset split files `*.list`) is
-licensed under the Creative Commons Attribution-NonCommercial 4.0
-International License (CC BY-NC 4.0).
+This dataset (`datasets/`, including all field soybean images `Img*.jpg` and
+point annotation files `Img*.txt`) is licensed under the Creative Commons
+Attribution-NonCommercial 4.0 International License (CC BY-NC 4.0).
 
 You are free to:
 - Share — copy and redistribute the material in any medium or format

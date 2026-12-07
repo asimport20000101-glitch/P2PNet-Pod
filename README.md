@@ -10,7 +10,7 @@ Point-based field soybean visible pod counting from oblique UAV imagery, includi
 P2PNet-Pod/
 ├── Crops/       # Multi-view oblique UAV plot cropping toolkit (`plot_crop`)
 ├── Model/       # P2PNet-Pod counting model (train / eval / inference / tests)
-├── datasets/    # 368 field soybean images, 384,855 point labels, and split lists
+├── datasets/    # 368 field soybean images and 384,855 point labels
 └── LICENSE      # Component licensing summary
 ```
 
@@ -33,7 +33,7 @@ cd Model
 pip install -r requirements.txt
 pytest tests/
 
-# Train from scratch on ../datasets/{train,val}.list
+# Train (prepare train.list / val.list under --data_root)
 python train.py \
   --data_root ../datasets \
   --fpn_fusion_levels 2 \
@@ -44,7 +44,7 @@ python train.py \
   --batch_size 8 \
   --epochs 181
 
-# Evaluate on ../datasets/test.list
+# Evaluate (prepare test.list under --data_root)
 python eval_batch.py \
   --weight_path ./ckpt/best_mae.pth \
   --data_root ../datasets \

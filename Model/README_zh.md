@@ -35,7 +35,7 @@ pip install -r requirements.txt
 pytest tests/
 ```
 
-`../datasets/` 包含 `train.list`（256）、`val.list`（57）与 `test.list`（55），每行格式为 `图像 标注`（`.txt` 每行一个 `x y` 坐标）：
+在 `--data_root`（默认 `../datasets`）下自行准备 `train.list`、`val.list` 与 `test.list`，每行格式为 `图像 标注`（`.txt` 每行一个 `x y` 坐标）：
 
 ```bash
 # 训练

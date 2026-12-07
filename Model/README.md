@@ -35,7 +35,7 @@ pip install -r requirements.txt
 pytest tests/
 ```
 
-`../datasets/` includes `train.list` (256), `val.list` (57), and `test.list` (55) (`image label` pairs, `x y` per line in `.txt`):
+Prepare `train.list`, `val.list`, and `test.list` under `--data_root` (default `../datasets`), with one `image label` pair per line (each `.txt` stores one `x y` point per line):
 
 ```bash
 # Train

@@ -10,7 +10,7 @@
 P2PNet-Pod/
 ├── Crops/       # 多视角无人机倾斜影像小区裁剪工具（plot_crop）
 ├── Model/       # P2PNet-Pod 计数模型（训练 / 评估 / 推理 / 单测）
-├── datasets/    # 368 幅田间大豆影像、384,855 个点标注与划分列表
+├── datasets/    # 368 幅田间大豆影像与 384,855 个点标注
 └── LICENSE      # 分层许可协议总说明
 ```
 
@@ -33,7 +33,7 @@ cd Model
 pip install -r requirements.txt
 pytest tests/
 
-# 使用 ../datasets/{train,val}.list 从头训练
+# 训练（在 --data_root 下准备 train.list / val.list）
 python train.py \
   --data_root ../datasets \
   --fpn_fusion_levels 2 \
@@ -44,7 +44,7 @@ python train.py \
   --batch_size 8 \
   --epochs 181
 
-# 在 ../datasets/test.list 上批量评估
+# 批量评估（在 --data_root 下准备 test.list）
 python eval_batch.py \
   --weight_path ./ckpt/best_mae.pth \
   --data_root ../datasets \
