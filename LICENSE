@@ -32,5 +32,5 @@ component.
    - Full text and third-party notices: `Model/LICENSE`
 
 4. Root Documentation and Showcase Assets (`README*.md`, `Crops/vis/`, `Model/vis/`)
-   - Documentation files and pre-computed visual/numerical showcases are
-     provided for academic reference under CC BY-NC 4.0 unless otherwise noted.
+   - Documentation files and qualitative visual showcases are provided for
+     academic reference under CC BY-NC 4.0 unless otherwise noted.

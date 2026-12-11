@@ -4,13 +4,15 @@
 
 Point-based field soybean visible pod counting from oblique UAV imagery, including a multi-view plot cropping toolkit, an improved P2PNet counting model, and a 368-image annotated field dataset.
 
+> **Release Status**: The `Crops/` and `Model/` codebases are publicly available. The field dataset (`datasets/`) will be publicly released upon publication of the associated paper; dataset statistics and annotation format are documented in [datasets/README.md](datasets/README.md).
+
 ## Structure
 
 ```text
 P2PNet-Pod/
 ├── Crops/       # Multi-view oblique UAV plot cropping toolkit (`plot_crop`)
 ├── Model/       # P2PNet-Pod counting model (train / eval / inference / tests)
-├── datasets/    # 368 field soybean images and 384,855 point labels
+├── datasets/    # Field dataset documentation (368 images & 384,855 points; to be released after paper publication)
 └── LICENSE      # Component licensing summary
 ```
 
@@ -63,6 +65,8 @@ Results on 73 combined test images (55 self-built + 18 [SoybeanNet](https://www.
 | Ours (`Img*`) | 55 | 62,041 | 207.13 | 284.64 | 0.7898 | 20.20 |
 | SoybeanNet (`DJI_*`) | 18 | 37,961 | 232.61 | 296.10 | 0.8811 | 11.97 |
 | **Total** | **73** | **100,002** | **213.41** | **287.51** | **0.8730** | **18.17** |
+
+Representative qualitative predictions from the self-built test subset (12 images) are provided in [Model/vis/](Model/vis/).
 
 ## License
 

@@ -15,7 +15,7 @@ Model/
 ├── crowd_datasets/SHHA/       # 数据集加载与数据增强
 ├── util/misc.py               # 批处理对齐、32 倍数填充与工具函数
 ├── tests/                     # 单元测试（匹配、定位损失、RLS）
-├── vis/                       # 测试集展示（12 张可视化图、73 份点明细与汇总表）
+├── vis/                       # 测试集可视化展示（12 张代表性预测图）
 ├── requirements.txt
 └── LICENSE
 ```
@@ -35,7 +35,7 @@ pip install -r requirements.txt
 pytest tests/
 ```
 
-在 `--data_root`（默认 `../datasets`）下自行准备 `train.list`、`val.list` 与 `test.list`，每行格式为 `图像 标注`（`.txt` 每行一个 `x y` 坐标）：
+在 `--data_root`（默认 `../datasets`，自建数据集将在论文发表后公开；当前可直接使用同格式的自定义数据或 [SoybeanNet](https://www.kaggle.com/datasets/jiajiali/uav-based-soybean-pod-images)）下自行准备 `train.list`、`val.list` 与 `test.list`，每行格式为 `图像 标注`（`.txt` 每行一个 `x y` 坐标）：
 
 ```bash
 # 训练
@@ -57,7 +57,7 @@ python eval_batch.py \
 
 # 单图推理
 python run_test.py \
-  --img_path ../datasets/Img001.jpg \
+  --img_path /path/to/image.jpg \
   --weight_path ./ckpt/best_mae.pth \
   --output_dir ./infer_out --threshold 0.5 --dedup_radius 5
 ```
@@ -71,8 +71,7 @@ python run_test.py \
 | 无去重（`r0`） | 214.79 | 289.57 | 0.8712 | 18.28 | 1344.96 |
 | 贪心近邻去重（`r5`） | **213.41** | **287.51** | **0.8730** | **18.17** | 1312.67 |
 
-- `vis/Img*_pred<N>.jpg`：自建测试子集 12 张代表性可视化展示图。
-- `vis/points/<name>.csv`、`vis/summary.csv`、`vis/summary.json`：全部 73 张测试图候选点明细（`x, y, score, kept_r5`）与整体指标。
+- `vis/Img*_pred<N>.jpg`：自建测试子集 12 张代表性预测可视化图。
 
 ## 致谢与许可
 

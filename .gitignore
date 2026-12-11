@@ -23,3 +23,8 @@ Thumbs.db
 .vscode/
 .idea/
 .env
+
+# Unpublished field dataset files (to be released upon paper publication)
+datasets/*.jpg
+datasets/*.txt
+datasets/*.list

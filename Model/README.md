@@ -15,7 +15,7 @@ Model/
 ├── crowd_datasets/SHHA/       # Dataset loader & augmentations
 ├── util/misc.py               # Collation, block-32 padding, distributed helpers
 ├── tests/                     # Unit tests (matching, point loss, RLS)
-├── vis/                       # Test-set showcase (12 vis images, 73 CSVs, summaries)
+├── vis/                       # Test-set qualitative showcase (12 representative images)
 ├── requirements.txt
 └── LICENSE
 ```
@@ -35,7 +35,7 @@ pip install -r requirements.txt
 pytest tests/
 ```
 
-Prepare `train.list`, `val.list`, and `test.list` under `--data_root` (default `../datasets`), with one `image label` pair per line (each `.txt` stores one `x y` point per line):
+Prepare `train.list`, `val.list`, and `test.list` under `--data_root` (default `../datasets`, to be released after paper publication; custom data or [SoybeanNet](https://www.kaggle.com/datasets/jiajiali/uav-based-soybean-pod-images) in the same format can be used directly), with one `image label` pair per line (each `.txt` stores one `x y` point per line):
 
 ```bash
 # Train
@@ -57,7 +57,7 @@ python eval_batch.py \
 
 # Single-image inference
 python run_test.py \
-  --img_path ../datasets/Img001.jpg \
+  --img_path /path/to/image.jpg \
   --weight_path ./ckpt/best_mae.pth \
   --output_dir ./infer_out --threshold 0.5 --dedup_radius 5
 ```
@@ -71,8 +71,7 @@ Test-set showcase on **73** combined images (55 self-built + 18 [SoybeanNet](htt
 | None (`r0`) | 214.79 | 289.57 | 0.8712 | 18.28 | 1344.96 |
 | Greedy NMS (`r5`) | **213.41** | **287.51** | **0.8730** | **18.17** | 1312.67 |
 
-- `vis/Img*_pred<N>.jpg`: 12 representative visualizations from the self-built test subset.
-- `vis/points/<name>.csv`, `vis/summary.csv`, `vis/summary.json`: Candidate points (`x, y, score, kept_r5`) and aggregate metrics for all 73 test images.
+- `vis/Img*_pred<N>.jpg`: 12 representative qualitative predictions from the self-built test subset.
 
 ## Acknowledgements & License
 

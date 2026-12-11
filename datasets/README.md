@@ -4,6 +4,8 @@
 
 Self-built oblique UAV field soybean point-annotation dataset (~12 m altitude, covering upright, lodged, dry-stalk, and weed-interference plots).
 
+> **Availability**: The field images (`Img001.jpg` – `Img368.jpg`) and point annotations (`Img001.txt` – `Img368.txt`) will be publicly released upon publication of the associated paper. This directory currently provides dataset statistics and format documentation for reference.
+
 ## Statistics
 
 | Images | Total Points | Mean | Median | Min–Max |
