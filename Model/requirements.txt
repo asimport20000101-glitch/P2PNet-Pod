@@ -1,0 +1,10 @@
+# Tested with Python >= 3.10 and PyTorch >= 2.0 (paper: Python 3.11, PyTorch 2.12)
+torch>=2.0
+torchvision>=0.15
+tensorboardX
+numpy
+scipy
+Pillow
+opencv-python
+# Optional (for running unit tests via `pytest tests/`):
+# pytest

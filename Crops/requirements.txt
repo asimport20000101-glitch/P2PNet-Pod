@@ -1,0 +1,5 @@
+# Tested with Python >= 3.10
+numpy
+opencv-python
+# Optional (for running unit tests via `pytest tests/`):
+# pytest
